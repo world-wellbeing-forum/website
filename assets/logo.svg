@@ -1,1 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 638 638" role="img" aria-labelledby="t d"><title id="t">World Wellbeing Forum</title><desc id="d">Green silhouettes of a family running, enclosed in a gold circle, with gold World Wellbeing Forum lettering.</desc><rect width="638" height="638" fill="#fff"/><circle cx="319" cy="319" r="309" fill="none" stroke="#c9a65e" stroke-width="10"/><path d="M252,489 L243,494 L198,492 L239,497 L249,495Z M269,447 L275,449 L273,454 L266,451Z M249,440 L227,461 L219,462 L215,457 L234,436 L243,435Z M272,408 L278,409 L276,416 L271,415Z M167,398 L161,401 L151,420 L154,450 L177,411 L175,402Z M215,367 L212,392 L208,399 L202,384 L211,368Z M52,365 L34,404 L24,410 L32,433 L47,428 L79,392 L79,387Z M74,232 L78,235 L75,237 L72,234Z M74,217 L78,219 L79,228 L72,223Z M144,201 L137,210 L138,230 L143,241 L122,253 L126,287 L140,287 L153,275 L169,270 L176,273 L176,283 L169,295 L154,298 L125,314 L124,328 L115,342 L117,357 L139,383 L147,380 L182,401 L184,422 L200,458 L195,483 L197,486 L242,491 L249,485 L237,480 L231,468 L242,460 L253,463 L267,460 L277,471 L297,472 L294,479 L296,498 L312,497 L304,496 L301,492 L310,458 L296,440 L303,425 L324,423 L321,419 L310,420 L305,415 L306,404 L302,397 L308,388 L310,372 L292,368 L287,372 L274,372 L259,381 L275,382 L283,376 L288,385 L283,395 L269,400 L262,410 L263,419 L239,403 L239,399 L244,396 L245,375 L261,373 L281,357 L281,351 L277,348 L272,352 L272,357 L256,365 L250,361 L241,336 L250,333 L251,320 L246,313 L247,304 L240,301 L228,302 L214,309 L214,321 L218,330 L224,333 L224,340 L219,349 L201,363 L196,376 L192,376 L187,368 L159,345 L163,341 L169,312 L179,316 L215,297 L228,296 L237,283 L235,276 L227,276 L207,291 L185,296 L177,256 L162,246 L175,243 L175,233 L179,229 L175,202 L164,198Z M91,189 L80,195 L75,207 L64,219 L56,236 L57,250 L31,272 L19,287 L19,302 L30,330 L26,350 L32,361 L43,361 L45,338 L40,328 L36,288 L56,275 L66,316 L53,344 L56,363 L80,383 L123,410 L125,437 L140,470 L137,506 L148,511 L185,513 L191,509 L191,502 L183,509 L188,501 L174,495 L171,490 L173,487 L153,466 L147,435 L146,398 L130,377 L101,352 L99,347 L109,310 L119,313 L150,295 L167,291 L172,275 L163,275 L143,290 L129,294 L123,292 L116,253 L100,241 L103,238 L111,239 L114,232 L115,202 L108,192Z" fill="#79bd43"/><g fill="#c9a65e" font-family="Arial,Helvetica,sans-serif" text-anchor="middle"><text x="465" y="278" font-size="56" font-weight="300" letter-spacing="1">WORLD</text><text x="466" y="338" font-size="51" font-weight="700" letter-spacing="0">WELLBEING</text><text x="466" y="401" font-size="57" font-weight="300" letter-spacing="1">FORUM</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 720" role="img" aria-labelledby="title desc">
+<title id="title">World Well-Being Forum</title>
+<desc id="desc">Gold World Well-Being Forum lettering above a New Zealand landscape with a silver fern, kiwi bird, mountains, river and pōhutukawa flowers, framed by a green crescent.</desc>
+<defs>
+  <linearGradient id="gold" x1="0" y1="0" x2="0.15" y2="1"><stop offset="0" stop-color="#f5d77b"/><stop offset=".28" stop-color="#d7aa36"/><stop offset=".58" stop-color="#b67d12"/><stop offset=".82" stop-color="#f1ce69"/><stop offset="1" stop-color="#a66e0a"/></linearGradient>
+  <linearGradient id="fern" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8bc34a"/><stop offset=".55" stop-color="#3d8a32"/><stop offset="1" stop-color="#14552d"/></linearGradient>
+  <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4ec6e8"/><stop offset="1" stop-color="#0877b5"/></linearGradient>
+</defs>
+<path d="M606 34 C420 70 275 205 250 380 C220 590 415 690 620 652 C750 628 830 550 858 450" fill="none" stroke="url(#fern)" stroke-width="18" stroke-linecap="round"/>
+<g fill="url(#gold)" stroke="#a96e08" stroke-width="1.2" paint-order="stroke">
+  <text x="475" y="172" text-anchor="middle" font-family="Montserrat,Arial,sans-serif" font-size="92" font-weight="800" letter-spacing="3">WORLD</text>
+  <text x="475" y="276" text-anchor="middle" font-family="Montserrat,Arial,sans-serif" font-size="76" font-weight="800" letter-spacing="1">WELL-BEING</text>
+  <text x="475" y="382" text-anchor="middle" font-family="Montserrat,Arial,sans-serif" font-size="92" font-weight="800" letter-spacing="3">FORUM</text>
+</g>
+<path d="M312 505 L385 434 L430 466 L492 399 L575 486 L628 465 L690 520Z" fill="#102e50"/>
+<path d="M354 474 L385 434 L411 456 L391 451 L380 463 L370 458Z M460 439 L492 399 L532 447 L510 432 L493 414 L480 440Z M548 474 L575 486 L628 465 L605 482 L580 478Z" fill="#fff"/>
+<path d="M290 536 C380 493 465 505 550 535 C630 563 710 540 778 510 L790 560 C700 615 600 626 505 590 C420 558 350 563 290 585Z" fill="#55a83b"/>
+<path d="M475 574 C555 560 635 574 715 596 C670 620 594 630 525 611Z" fill="url(#water)" stroke="#fff" stroke-width="7"/>
+<path d="M286 570 C350 548 414 555 468 579" fill="none" stroke="#fff" stroke-width="7"/>
+<g fill="#09284a">
+  <ellipse cx="706" cy="532" rx="48" ry="34"/>
+  <circle cx="744" cy="510" r="25"/>
+  <path d="M759 514 L812 526 L758 527Z"/>
+  <path d="M690 556 L679 590 L690 592 L709 557 M724 556 L726 589 L739 590 L741 550"/>
+  <circle cx="751" cy="503" r="3" fill="#fff"/>
+</g>
+<path d="M290 618 C350 590 408 595 470 628" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/>
+<g stroke="#fff" stroke-width="7" stroke-linecap="round">
+  <path d="M295 616 L260 590 M315 609 L287 575 M337 606 L314 567 M359 608 L341 568 M382 614 L370 576 M405 620 L398 584 M428 628 L425 594 M450 637 L453 604"/>
+</g>
+<g fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"><path d="M292 616 L270 640 M315 609 L300 638 M337 606 L330 638 M359 608 L359 641 M382 614 L389 645 M405 620 L418 647 M428 628 L445 650"/></g>
+<g stroke="#2e7d32" stroke-width="8" stroke-linecap="round" fill="none"><path d="M786 548 C805 510 812 470 827 430 M818 534 C845 505 857 477 865 448"/></g>
+<g fill="#e53935" stroke="#b71c1c" stroke-width="1.5">
+  <path d="M824 438 C801 418 805 393 821 402 C825 377 844 385 845 405 C862 385 876 403 859 421 C884 419 884 442 858 445 C875 462 856 475 841 452 C833 477 812 465 824 438Z"/>
+  <path d="M786 482 C768 466 773 448 787 455 C792 437 807 443 807 458 C821 445 833 461 817 472 C837 475 832 493 812 490 C821 508 804 516 796 494 C783 510 770 497 786 482Z"/>
+</g>
+<g fill="#f6c744"><circle cx="842" cy="429" r="5"/><circle cx="803" cy="480" r="4"/></g>
+<g fill="#3f8f38"><path d="M803 465 C775 447 767 453 775 471 C785 480 798 476 803 465Z M844 484 C865 462 879 467 872 486 C862 496 850 493 844 484Z M789 515 C766 502 754 511 767 526 C779 530 789 524 789 515Z"/></g>
+</svg>

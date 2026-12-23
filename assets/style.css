@@ -19,3 +19,56 @@
 @media(max-width:760px){.journal-grid{grid-template-columns:1fr}}
 .hero-card img,.founder-layout>img.portrait,.founder-bio>img.portrait{object-position:center 18%}.hero-card img{height:156px}
 .founder-layout>img.portrait,.founder-bio>img.portrait{height:auto;aspect-ratio:3/4;object-fit:cover}.hero-card img{aspect-ratio:auto}
+
+
+/* World Well-Being Forum — Kiwi gold identity */
+:root{
+  --green:#2f6848;
+  --green-dark:#173f32;
+  --leaf:#69a943;
+  --gold:#c99a2e;
+  --gold-light:#f0d477;
+  --ink:#20342b;
+  --muted:#596b62;
+  --cream:#fbf8ef;
+  --line:#e7ddc5;
+}
+h1,h2,h3{
+  font-family:Montserrat,Avenir,"Segoe UI",Arial,sans-serif;
+  font-weight:700;
+  letter-spacing:-.025em;
+}
+h1{color:#b98519}
+h2{color:var(--green-dark)}
+.site-header{border-bottom-color:#dfc477}
+.brand img{width:146px;height:96px;object-fit:contain}
+.site-header nav a:hover{color:#b98519}
+.nav-cta,.button{
+  background:linear-gradient(135deg,#f0d477 0%,#c99a2e 55%,#ad7717 100%);
+  border-color:#bd8d22;
+  color:#173f32;
+  box-shadow:0 5px 14px #8b68151c;
+}
+.nav-cta:hover,.button:hover{
+  background:linear-gradient(135deg,#e8c45c 0%,#b98519 100%);
+  border-color:#a87512;
+  color:#173f32;
+}
+.hero-v2 h1,.hero h1{color:#f0d477;text-shadow:0 2px 14px #0005}
+.hero h1 em{color:#f5d77b}
+.button-gold{background:linear-gradient(135deg,#f4dc8b,#c99a2e 65%,#ad7717);border-color:#bd8d22;color:#173f32}
+.button-gold:hover{background:linear-gradient(135deg,#e8c45c,#b98519);color:#173f32}
+.button-ghost{border-color:#f0d477;color:#fff}
+.button-ghost:hover{background:#f0d47722;color:#fff;border-color:#f0d477}
+.eyebrow,.dimension-grid article>span,.ico{color:var(--gold)}
+.text-link{color:#9b6c12;border-bottom-color:var(--gold)}
+.text-link:hover{color:var(--green-dark)}
+.quote-section{background:#fbf7e9;border-top:1px solid #ead9a8;border-bottom:1px solid #ead9a8}
+.quote-section blockquote{color:#76510d}
+.founder-feature{border-top:4px solid var(--gold)}
+.founder-layout>img.portrait,.founder-bio>img.portrait{border-color:var(--gold)}
+.topics article{border-top-color:var(--gold)}
+.contact-form input:focus,.contact-form select:focus,.contact-form textarea:focus{outline-color:var(--gold)}
+.footer-logo img{width:150px;height:120px;object-fit:contain}
+@media(max-width:1000px){.brand img{width:122px;height:86px}}
+@media(max-width:760px){.brand img{width:112px;height:78px}}
